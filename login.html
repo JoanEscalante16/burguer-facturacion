@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Burger House | Ingreso</title>
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <main class="login-card">
+    <div class="logo" aria-hidden="true">🍔</div>
+    <h1>Burger House</h1>
+    <p class="subtitle">Sistema de facturación</p>
+
+    <form id="loginForm" novalidate>
+      <label for="usuario">Usuario</label>
+      <input type="text" id="usuario" name="usuario" placeholder="Ingresa tu usuario" autocomplete="username">
+
+      <label for="clave">Contraseña</label>
+      <input type="password" id="clave" name="clave" placeholder="Ingresa tu contraseña" autocomplete="current-password">
+
+      <p id="mensajeError" class="error" role="alert"></p>
+
+      <button type="submit">Ingresar</button>
+    </form>
+  </main>
+
+  <!-- HU-03: la lógica de validación vive en js/login.js -->
+  <script src="js/login.js"></script>
+</body>
+</html>
